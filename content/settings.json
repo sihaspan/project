@@ -4,7 +4,11 @@
     "whatsapp": "254182975535",
     "location": "Nairobi, Kenya"
   },
-  "social": {},
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/sihaspan/home/",
+    "facebook": "https://www.facebook.com/profile.php",
+    "instagram": "https://www.instagram.com/sihaspan/"
+  },
   "footer": {
     "blurb": "Stronger health systems for better outcomes ; healthcare organizations, public institutions, and development partners."
   }
