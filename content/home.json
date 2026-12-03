@@ -13,7 +13,7 @@
   "strip": [
     {
       "name": "Individuals & Communities",
-      "icon": "team"
+      "icon": "user"
     },
     {
       "name": "Healthcare organizations",
@@ -54,7 +54,7 @@
     "buttonText": "View all services"
   },
   "cta": {
-    "heading": "Share your priorities, and we’ll show you how evidence-based health literacy and strategic advisory can drive smarter decisions and build responsive, high-performing health systems.",
+    "heading": "Drive smarter decisions and build responsive, high-performing health systems.",
     "text": "Tell us what you are trying to solve and we will tell you how we can help.",
     "button": "Let`s Talk"
   }
