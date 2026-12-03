@@ -15,7 +15,7 @@
       "tag": "Direction",
       "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
       "capabilities": [
-        "Leadership and Management",
+        "Leadership & Management",
         "Organizational Transformation",
         "Strategy & Growth"
       ]
@@ -28,17 +28,17 @@
       "capabilities": [
         "Quality & Safety",
         "Risk & Regulation",
-        "Workforce Development"
+        "Workforce Plan"
       ]
     },
     {
       "icon": "facility",
       "title": "Health Facility Development",
-      "tag": "Health Literacy",
+      "tag": "Facility Development",
       "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
       "capabilities": [
         "Service Design",
-        "Project Management",
+        "Feasibility Planning",
         "Digital Health Architecture"
       ]
     },
