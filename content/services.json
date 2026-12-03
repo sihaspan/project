@@ -13,55 +13,55 @@
       "icon": "growth",
       "title": "Strategy & Growth",
       "tag": "Direction",
-      "body": "Market entry, service-line strategy, scenario planning, program design, competitive positioning, opportunity assessment and investment decisions.",
+      "body": "Make informed strategic decisions, strengthen their institutional positioning, unlock investment opportunities and achieve sustainable growth.",
       "capabilities": [
-        "Scenario Planning",
-        "Investment Planning",
-        "Strategic Planning"
+        "Feasibility & Investment Advisory",
+        "Organizational Transformation",
+        "Partnerships & Resource Mobilization"
       ]
     },
     {
       "icon": "technology",
       "title": "Health Technology",
       "tag": "Health-Tech",
-      "body": "Digital health strategy, Technology Implementation, Regulatory Compliance and Tech tailoring",
+      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
       "capabilities": [
-        "Knowledge Management",
-        "Implementation",
-        "Ecosystem Scaling"
+        "Digital Health Architecture",
+        "Emerging Health Technologies",
+        "Health Data and Analytics"
       ]
     },
     {
       "icon": "governance",
-      "title": "Clinical Governance & Quality",
+      "title": "Clinical Governance ",
       "tag": "Standards",
       "body": "Governance frameworks, quality systems and compliance tool kits that hold up to regulatory and accreditation scrutiny.",
       "capabilities": [
-        "Quality",
-        "Systems",
-        "Leadership"
+        "Quality & Safety",
+        "Risk & Regulation",
+        "Workforce Development"
       ]
     },
     {
       "icon": "facility",
-      "title": "Health Facility Development",
-      "tag": "Infrastructure",
-      "body": "Needs Assessment, Workflow design and project oversight for new and expanding health facilities, from concept through to commissioning.",
+      "title": "Health Literacy",
+      "tag": "Health Literacy",
+      "body": "Supporting the development of fit-for-purpose, sustainable and patient-centered health literate systems",
       "capabilities": [
-        "Resource Mapping",
-        "Feasibility",
-        "Service Design"
+        "Individual Health Literacy",
+        "Organizational Health Literacy",
+        "Systemic Health Literacy"
       ]
     },
     {
       "icon": "advisory",
       "title": "Specialized Advisory",
       "tag": "Bespoke",
-      "body": "Specific time bound - technical reviews, implementations research, fractional consultancy ",
+      "body": "Multidisciplinary expertise for complex health sector challenges.",
       "capabilities": [
-        "Technical Reviews",
         "Implementation Research",
-        "Systemic Health Literacy"
+        "Resource Mapping",
+        "Fractional Consultancy"
       ]
     }
   ],
@@ -73,21 +73,21 @@
     },
     "items": [
       {
-        "title": "Healthcare organizations",
-        "body": "Medical centers, hospitals and networks planning  to start, expand or resolve operational strain."
+        "title": "Individuals & Communities",
+        "body": "Understand health information, navigate care, and make confident health decisions"
       },
       {
-        "title": "Public Institutions",
-        "body": "Optimize public health frameworks, Operational efficiency and Policy Design"
+        "title": "Healthcare organizations",
+        "body": "Make care easier to navigate, understand"
       },
       {
         "title": "Development partners",
-        "body": "Community engagement, specialized advisory services and localized reality within communities and institutions."
+        "body": "Turn funding and policy goals into lasting, community-owned health outcomes.."
       }
     ]
   },
   "cta": {
-    "heading": "Have a healthcare challenge that needs a systems-level solution?",
+    "heading": "Drive smarter decisions and build responsive high-performing health systems.",
     "text": "Tell us about the challenge and we’ll help you scope the right engagement.",
     "button": "Let’s Talk"
   }
