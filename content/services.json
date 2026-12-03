@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Services & Who We Serve — SihaSpan",
-    "description": "Five areas of practice: Strategy & Growth, Health Facility Development, Clinical Governance & Quality, Health Technology and Specialized Consultancy."
+    "description": "Five areas of practice: Investment advisory, Health Technology, Clinical Governance, Digital Health and Specialized Consultancy."
   },
   "head": {
     "kicker": "What we do",
@@ -11,13 +11,35 @@
   "items": [
     {
       "icon": "growth",
-      "title": "Strategy & Growth",
+      "title": "Investment Advisory",
       "tag": "Direction",
-      "body": "Make informed strategic decisions, strengthen their institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
       "capabilities": [
-        "Feasibility & Investment Advisory",
+        "Leadership and Management",
         "Organizational Transformation",
-        "Partnerships & Resource Mobilization"
+        "Strategy & Growth"
+      ]
+    },
+    {
+      "icon": "governance",
+      "title": "Clinical Governance ",
+      "tag": "Standards",
+      "body": "Governance frameworks, quality management systems and compliance tool kits that hold up to regulatory scrutiny and risk management.",
+      "capabilities": [
+        "Quality & Safety",
+        "Risk & Regulation",
+        "Workforce Development"
+      ]
+    },
+    {
+      "icon": "facility",
+      "title": "Health Facility Development",
+      "tag": "Health Literacy",
+      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
+      "capabilities": [
+        "Service Design",
+        "Project Management",
+        "Digital Health Architecture"
       ]
     },
     {
@@ -32,35 +54,13 @@
       ]
     },
     {
-      "icon": "governance",
-      "title": "Clinical Governance ",
-      "tag": "Standards",
-      "body": "Governance frameworks, quality systems and compliance tool kits that hold up to regulatory and accreditation scrutiny.",
-      "capabilities": [
-        "Quality & Safety",
-        "Risk & Regulation",
-        "Workforce Development"
-      ]
-    },
-    {
-      "icon": "facility",
-      "title": "Health Literacy",
-      "tag": "Health Literacy",
-      "body": "Supporting the development of fit-for-purpose, sustainable and patient-centered health literate systems",
-      "capabilities": [
-        "Individual Health Literacy",
-        "Organizational Health Literacy",
-        "Systemic Health Literacy"
-      ]
-    },
-    {
       "icon": "advisory",
       "title": "Specialized Advisory",
       "tag": "Bespoke",
       "body": "Multidisciplinary expertise for complex health sector challenges.",
       "capabilities": [
         "Implementation Research",
-        "Resource Mapping",
+        "Systemic Health Literacy",
         "Fractional Consultancy"
       ]
     }
