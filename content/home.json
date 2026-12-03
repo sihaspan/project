@@ -1,12 +1,12 @@
 {
   "seo": {
-    "title": "SihaSpan — Stronger Health Systems for Better Outcomes",
-    "description": "We works with healthcare organizations, public institutions, and development partners in designing and translating strategy into practical solutions that perform in the real world."
+    "title": "SihaSpan —  Advancing Health Literacy. Transforming Health Systems",
+    "description": "We advance health literacy and transform health systems through research, education, and strategic partnerships; making care more accessible, understandable and responsive for everyone."
   },
   "hero": {
-    "eyebrow": "Health systems advisory",
-    "heading": "Stronger health systems for better Outcomes.",
-    "lede": "We works with healthcare organizations, public institutions and development partners to turn strategy into practical solutions that perform under real-world conditions.",
+    "eyebrow": "Health literacy and Health systems advisory",
+    "heading": "Advancing Health Literacy. Transforming Health Systems",
+    "lede": "We advance health literacy and transform health systems through research, education, and strategic partnerships; making care more accessible, understandable and responsive for everyone.",
     "primaryButton": "Start a conversation",
     "secondaryButton": "See how we work"
   },
@@ -28,7 +28,7 @@
     "head": {
       "kicker": "Why SihaSpan",
       "heading": "Advisory that gets implemented.",
-      "description": "We works with healthcare organizations, public institutions and development partners to turn strategy into practical solutions that perform under real-world conditions."
+      "description": "We advance health literacy and transform health systems through research, education and strategic partnerships; making care more accessible, understandable and responsive for everyone."
     },
     "items": [
       {
@@ -54,8 +54,8 @@
     "buttonText": "View all services"
   },
   "cta": {
-    "heading": "Have a healthcare challenge that needs a systems-level solution?",
-    "text": "Tell us what you're trying to solve and we'll tell you how we can help.",
-    "button": "Let’s Talk"
+    "heading": "Share your priorities, and we’ll show you how evidence-based health literacy and strategic advisory can drive smarter decisions and build responsive, high-performing health systems.",
+    "text": "Tell us what you are trying to solve and we will tell you how we can help.",
+    "button": "Let`s Talk"
   }
 }
