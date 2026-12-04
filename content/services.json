@@ -10,17 +10,6 @@
   },
   "items": [
     {
-      "icon": "growth",
-      "title": "Investment Advisory",
-      "tag": "Direction",
-      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
-      "capabilities": [
-        "Leadership & Management",
-        "Organizational Transformation",
-        "Strategy & Growth"
-      ]
-    },
-    {
       "icon": "governance",
       "title": "Clinical Governance ",
       "tag": "Standards",
@@ -54,6 +43,17 @@
       ]
     },
     {
+      "icon": "growth",
+      "title": "Investment Advisory",
+      "tag": "Direction",
+      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "capabilities": [
+        "Due diligence",
+        "Investment alignment",
+        "Strategy & Growth"
+      ]
+    },
+    {
       "icon": "advisory",
       "title": "Specialized Advisory",
       "tag": "Bespoke",
@@ -73,21 +73,21 @@
     },
     "items": [
       {
-        "title": "Individuals & Communities",
-        "body": "Understand health information, navigate care, and make confident health decisions"
+        "title": "Development partners",
+        "body": "We collaborate with developments & implementing partners to co-design, implement and scale evidence-based health programs that drive sustainable systemic change."
       },
       {
         "title": "Healthcare organizations",
-        "body": "Make care easier to navigate, understand"
+        "body": "Hospitals, medical centers, and provider networks"
       },
       {
-        "title": "Development partners",
-        "body": "Turn funding and policy goals into lasting, community-owned health outcomes.."
+        "title": "Individuals & Communities",
+        "body": "We work alongside individuals, families and communities to bridge critical gaps in healthcare access"
       }
     ]
   },
   "cta": {
-    "heading": "Drive smarter decisions and build responsive high-performing health systems.",
+    "heading": "Smart decisions. Stronger systems. Better health outcomes",
     "text": "Tell us about the challenge and we’ll help you scope the right engagement.",
     "button": "Let’s Talk"
   }
