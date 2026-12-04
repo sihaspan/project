@@ -32,17 +32,6 @@
       ]
     },
     {
-      "icon": "facility",
-      "title": "Health Facility Development",
-      "tag": "Facility Development",
-      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
-      "capabilities": [
-        "Service Design",
-        "Feasibility Plan",
-        "Project Management"
-      ]
-    },
-    {
       "icon": "growth",
       "title": "Investment Advisory",
       "tag": "Direction",
@@ -62,6 +51,17 @@
         "Research",
         "Health Literacy",
         "Consultancy"
+      ]
+    },
+    {
+      "icon": "facility",
+      "title": "Health Facility Development",
+      "tag": "Facility Development",
+      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
+      "capabilities": [
+        "Service Design",
+        "Feasibility Plan",
+        "Project Management"
       ]
     }
   ],
