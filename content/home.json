@@ -4,8 +4,8 @@
     "description": "We transform health systems through research, education and strategic partnerships to  bridge the gap between strategy and implementation"
   },
   "hero": {
-    "eyebrow": "Strong health systems better outcomes.",
-    "heading": "Health Systems Advisory.",
+    "eyebrow": "Strong health systems better outcomes",
+    "heading": "Health Systems Advisory",
     "primaryButton": "Start a conversation",
     "secondaryButton": "See how we work"
   },
@@ -48,12 +48,12 @@
     "head": {
       "kicker": "What we do",
       "heading": "Five areas of practice.",
-      "description": "From strategy through to specialized assignments ; explore the full detail on our services page."
+      "description": "From Investment advisory through to specialized assignments ; explore the full detail on our services page."
     },
     "buttonText": "View all services"
   },
   "cta": {
-    "heading": "Drive smarter decisions & build high-performing health systems.",
+    "heading": "Smart decisions. Stronger systems. Better health outcomes",
     "text": "Tell us what you are trying to solve and we will tell you how we can help.",
     "button": "Let`s Talk"
   }
