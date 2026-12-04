@@ -10,14 +10,14 @@
   },
   "items": [
     {
-      "icon": "facility",
-      "title": "Health Facility Development",
-      "tag": "Facility Development",
-      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
+      "icon": "growth",
+      "title": "Investment Advisory",
+      "tag": "Direction",
+      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
       "capabilities": [
-        "Service Design",
-        "Feasibility Plan",
-        "Performance"
+        "Due diligence",
+        "Investment alignment",
+        "Strategy & Growth"
       ]
     },
     {
@@ -32,14 +32,14 @@
       ]
     },
     {
-      "icon": "growth",
-      "title": "Investment Advisory",
-      "tag": "Direction",
-      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "icon": "facility",
+      "title": "Health Facility Development",
+      "tag": "Facility Development",
+      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
       "capabilities": [
-        "Due diligence",
-        "Investment alignment",
-        "Strategy & Growth"
+        "Service Design",
+        "Feasibility Plan",
+        "Performance"
       ]
     },
     {
