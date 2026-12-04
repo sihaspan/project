@@ -10,25 +10,14 @@
   },
   "items": [
     {
-      "icon": "growth",
-      "title": "Investment Advisory",
-      "tag": "Direction",
-      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "icon": "technology",
+      "title": "Digital Technology",
+      "tag": "Dig -Tech",
+      "body": "Harnessing digital health technology, data and innovation to advance health literacy and transform health systems.",
       "capabilities": [
-        "Due diligence",
-        "Align investments",
-        "Strategy & Growth"
-      ]
-    },
-    {
-      "icon": "governance",
-      "title": "Governance ",
-      "tag": "Standards",
-      "body": "Governance frameworks, quality management systems and compliance tool kits that hold up to regulatory scrutiny and risk management.",
-      "capabilities": [
-        "System Design",
-        "Risk Management",
-        "Audit & Sustain"
+        "Capacity",
+        "Systems",
+        "Governance"
       ]
     },
     {
@@ -43,6 +32,28 @@
       ]
     },
     {
+      "icon": "governance",
+      "title": "Governance ",
+      "tag": "Standards",
+      "body": "Governance frameworks, quality management systems and compliance tool kits that hold up to regulatory scrutiny and risk management.",
+      "capabilities": [
+        "System Design",
+        "Risk Management",
+        "Audit & Sustain"
+      ]
+    },
+    {
+      "icon": "growth",
+      "title": "Investment Advisory",
+      "tag": "Direction",
+      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "capabilities": [
+        "Due diligence",
+        "Align investments",
+        "Strategy & Growth"
+      ]
+    },
+    {
       "icon": "advisory",
       "title": "Specialized Advisory",
       "tag": "Bespoke",
@@ -51,17 +62,6 @@
         "Consultancy",
         "Health Literacy",
         "Research"
-      ]
-    },
-    {
-      "icon": "technology",
-      "title": "Digital Technology",
-      "tag": "Dig -Tech",
-      "body": "Harnessing digital health technology, data and innovation to advance health literacy and transform health systems.",
-      "capabilities": [
-        "Capacity",
-        "Systems",
-        "Governance"
       ]
     }
   ],
