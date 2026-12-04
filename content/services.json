@@ -10,6 +10,17 @@
   },
   "items": [
     {
+      "icon": "technology",
+      "title": "Health Technology",
+      "tag": "Health-Tech",
+      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
+      "capabilities": [
+        "Digital Health Architecture",
+        "Emerging Health Technologies",
+        "Health Data and Analytics"
+      ]
+    },
+    {
       "icon": "governance",
       "title": "Clinical Governance ",
       "tag": "Standards",
@@ -27,19 +38,8 @@
       "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
       "capabilities": [
         "Service Design",
-        "Feasibility Planning",
-        "Digital Health Architecture"
-      ]
-    },
-    {
-      "icon": "technology",
-      "title": "Health Technology",
-      "tag": "Health-Tech",
-      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
-      "capabilities": [
-        "Digital Health Architecture",
-        "Emerging Health Technologies",
-        "Health Data and Analytics"
+        "Feasibility Plan",
+        "Project Management"
       ]
     },
     {
@@ -61,7 +61,7 @@
       "capabilities": [
         "Research",
         "Health Literacy",
-        "Fractional Consultancy"
+        "Consultancy"
       ]
     }
   ],
