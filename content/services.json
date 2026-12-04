@@ -22,23 +22,23 @@
     },
     {
       "icon": "governance",
-      "title": "Clinical Governance ",
+      "title": "Governance ",
       "tag": "Standards",
       "body": "Governance frameworks, quality management systems and compliance tool kits that hold up to regulatory scrutiny and risk management.",
       "capabilities": [
-        "Set Standards",
+        "System Design",
         "Risk Management",
-        "Quality & Safety"
+        "Audit & Sustain"
       ]
     },
     {
       "icon": "facility",
-      "title": "Health Facility Development",
+      "title": "Facility Development",
       "tag": "Facility Development",
       "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
       "capabilities": [
-        "Service Design",
-        "Feasibility Plan",
+        "Feasibility ",
+        "Operations",
         "Performance"
       ]
     },
@@ -48,9 +48,9 @@
       "tag": "Bespoke",
       "body": "Multidisciplinary expertise for complex health sector challenges.",
       "capabilities": [
-        "Research",
+        "Consultancy",
         "Health Literacy",
-        "Consultancy"
+        "Research"
       ]
     },
     {
@@ -59,9 +59,9 @@
       "tag": "Health-Tech",
       "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
       "capabilities": [
+        "Data and Analytics",
         "Digital Architecture",
-        "Emerging Technologies",
-        "Data and Analytics"
+        "Emerging Technologies"
       ]
     }
   ],
