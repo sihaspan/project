@@ -10,6 +10,17 @@
   },
   "items": [
     {
+      "icon": "growth",
+      "title": "Investment Advisory",
+      "tag": "Direction",
+      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
+      "capabilities": [
+        "Due diligence",
+        "Align investments",
+        "Strategy & Growth"
+      ]
+    },
+    {
       "icon": "technology",
       "title": "Digital Technology",
       "tag": "Dig -Tech",
@@ -40,17 +51,6 @@
         "System Design",
         "Risk Management",
         "Audit & Sustain"
-      ]
-    },
-    {
-      "icon": "growth",
-      "title": "Investment Advisory",
-      "tag": "Direction",
-      "body": "Make informed strategic decisions, strengthen institutional positioning, unlock investment opportunities and achieve sustainable growth.",
-      "capabilities": [
-        "Due diligence",
-        "Align investments",
-        "Strategy & Growth"
       ]
     },
     {
