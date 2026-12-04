@@ -15,9 +15,9 @@
       "tag": "Standards",
       "body": "Governance frameworks, quality management systems and compliance tool kits that hold up to regulatory scrutiny and risk management.",
       "capabilities": [
-        "Quality & Safety",
-        "Risk & Regulation",
-        "Workforce Plan"
+        "Set Standards",
+        "Risk Management",
+        "Quality & Safety"
       ]
     },
     {
@@ -59,8 +59,8 @@
       "tag": "Bespoke",
       "body": "Multidisciplinary expertise for complex health sector challenges.",
       "capabilities": [
-        "Implementation Research",
-        "Systemic Health Literacy",
+        "Research",
+        "Health Literacy",
         "Fractional Consultancy"
       ]
     }
