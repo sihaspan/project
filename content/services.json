@@ -10,14 +10,14 @@
   },
   "items": [
     {
-      "icon": "technology",
-      "title": "Health Technology",
-      "tag": "Health-Tech",
-      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
+      "icon": "facility",
+      "title": "Health Facility Development",
+      "tag": "Facility Development",
+      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
       "capabilities": [
-        "Digital Health Architecture",
-        "Emerging Health Technologies",
-        "Health Data and Analytics"
+        "Service Design",
+        "Feasibility Plan",
+        "Performance"
       ]
     },
     {
@@ -54,14 +54,14 @@
       ]
     },
     {
-      "icon": "facility",
-      "title": "Health Facility Development",
-      "tag": "Facility Development",
-      "body": "Supporting the development of fit-for-purpose infrastructure, sustainable and patient-centered service design",
+      "icon": "technology",
+      "title": "Health Technology",
+      "tag": "Health-Tech",
+      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
       "capabilities": [
-        "Service Design",
-        "Feasibility Plan",
-        "Performance"
+        "Digital Health Architecture",
+        "Emerging Health Technologies",
+        "Health Data and Analytics"
       ]
     }
   ],
