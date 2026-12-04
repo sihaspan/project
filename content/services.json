@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Services & Who We Serve — SihaSpan",
-    "description": "Five areas of practice: Investment advisory, Health Technology, Clinical Governance, Health Facility Development and Specialized Consultancy."
+    "description": "Five areas of practice: Investment advisory, Health technology, Clinical governance, Health facility development and Specialized consultancy."
   },
   "head": {
     "kicker": "What we do",
@@ -74,15 +74,15 @@
     "items": [
       {
         "title": "Development partners",
-        "body": "We collaborate with developments & implementing partners to co-design, implement and scale evidence-based health programs that drive sustainable systemic change."
+        "body": "We collaborate with communities, businesses, institutions & governments to co-design, implement and scale evidence-based health programs that drive sustainable systemic change."
       },
       {
         "title": "Healthcare organizations",
-        "body": "Hospitals, medical centers, and provider networks"
+        "body": "We empower public, private, or nonprofit organizations that deliver medical care, fund services, set health policies or protect community health."
       },
       {
         "title": "Individuals & Communities",
-        "body": "We work alongside individuals, families and communities to bridge critical gaps in healthcare access"
+        "body": "We work alongside individuals, families and communities during everyday interactions to bridge critical gaps in healthcare access through collective action."
       }
     ]
   },
