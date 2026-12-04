@@ -55,13 +55,13 @@
     },
     {
       "icon": "technology",
-      "title": "Health Technology",
-      "tag": "Health-Tech",
-      "body": "Harnessing technology, data and innovation to advance health literacy and transform health systems.",
+      "title": "Digital Technology",
+      "tag": "Dig -Tech",
+      "body": "Harnessing digital health technology, data and innovation to advance health literacy and transform health systems.",
       "capabilities": [
-        "Data and Analytics",
-        "Digital Architecture",
-        "Emerging Technologies"
+        "Capacity",
+        "Systems",
+        "Governance"
       ]
     }
   ],
