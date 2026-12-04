@@ -73,16 +73,16 @@
     },
     "items": [
       {
-        "title": "Development partners",
-        "body": "We collaborate with communities, businesses, institutions & governments to co-design, implement and scale evidence-based health programs that drive sustainable systemic change."
+        "title": "Individuals & Communities",
+        "body": "We work alongside individuals, families and communities during everyday interactions to bridge critical gaps in healthcare access through collective action."
       },
       {
         "title": "Healthcare organizations",
         "body": "We empower public, private, or nonprofit organizations that deliver medical care, fund services, set health policies or protect community health."
       },
       {
-        "title": "Individuals & Communities",
-        "body": "We work alongside individuals, families and communities during everyday interactions to bridge critical gaps in healthcare access through collective action."
+        "title": "Development partners",
+        "body": "We collaborate with communities, businesses, institutions & governments to co-design, implement and scale evidence-based health programs that drive sustainable systemic change."
       }
     ]
   },
